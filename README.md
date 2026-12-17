@@ -1,16 +1,43 @@
-# React + Vite
+# 📊 Persian / RTL Admin Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive, and fully RTL-supported Admin Dashboard built with **React**, **Vite**, and **Tailwind CSS**.
 
-Currently, two official plugins are available:
+🔗 **Live Demo:** [arash-admin-panel.netlify.app](https://arash-admin-panel.netlify.app)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Full RTL & Persian Localization:** Styled specifically for Persian typography with right-to-left UI layouts.
+- **Interactive Overview Dashboard:** Metric statistics cards, activity feeds, and progress metrics.
+- **Analytics & Charts:** Visual performance and monthly activity tracking.
+- **User Management Page:** Complete data table with role tags and action controls.
+- **Reports Module:** Filterable report listings and status badges.
+- **Settings & Profile Panel:** Configuration forms and notification toggles.
+- **Modern Tech Stack:** Fast build and HMR powered by Vite & React.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+
+- **Framework:** React.js
+- **Build Tool:** Vite
+- **Styling:** Tailwind CSS / CSS Modules
+- **Deployment:** Netlify
+- **Icons & UI:** Lucide React / Custom SVG
+
+---
+
+## 🚀 Getting Started Locally
+```bash
+# Clone the repository
+git clone https://github.com/Arash001-cor/arash-admin-panel.git
+
+# Navigate into the project
+cd arash-admin-panel
+
+# Install dependencies
+npm install
+
+# Start local development server
+npm run dev
