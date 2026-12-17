@@ -5,7 +5,7 @@ import PageHeader from '../../components/PageHeader'
 const seed = [
   { id: 1, type: 'report', title: 'گزارش عملکرد ماهانه آماده شد', body: 'گزارش بهمن‌ماه آماده‌ی دریافت است.', time: '۱۰ دقیقه پیش', read: false },
   { id: 2, type: 'user', title: 'کاربر جدید به پنل پیوست', body: 'سارا محمدی به‌عنوان مدیر محتوا اضافه شد.', time: '۲ ساعت پیش', read: false },
-  { id: 3, type: 'task', title: 'وظیفه‌ی طراحی داشبورد تکمیل شد', body: 'وضعیت وظیفه توسط آرش رضایی تغییر کرد.', time: 'دیروز، ۱۶:۴۰', read: true },
+  { id: 3, type: 'task', title: 'وظیفه‌ی طراحی داشبورد تکمیل شد', body: 'وضعیت وظیفه توسط آرش  تغییر کرد.', time: 'دیروز، ۱۶:۴۰', read: true },
   { id: 4, type: 'security', title: 'ورود جدید به حساب کاربری', body: 'ورود از مرورگر Chrome در همین دستگاه.', time: 'دیروز، ۰۹:۱۲', read: true },
   { id: 5, type: 'report', title: 'گزارش کاربران به‌روزرسانی شد', body: 'داده‌های کاربران برای بازه‌ی جدید ثبت شد.', time: '۲ روز پیش', read: true },
 ]

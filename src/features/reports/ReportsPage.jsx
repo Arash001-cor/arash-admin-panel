@@ -4,9 +4,9 @@ import PageHeader from '../../components/PageHeader'
 import { downloadCsv } from '../../utils/downloadCsv'
 
 const initialReports = [
-  { id: 'R-1048', title: 'گزارش عملکرد ماهانه', category: 'عملکرد', date: '۱۴۰۳/۱۱/۳۰', status: 'آماده', owner: 'آرش رضایی' },
+  { id: 'R-1048', title: 'گزارش عملکرد ماهانه', category: 'عملکرد', date: '۱۴۰۳/۱۱/۳۰', status: 'آماده', owner: 'آرش ' },
   { id: 'R-1047', title: 'گزارش کاربران فعال', category: 'کاربران', date: '۱۴۰۳/۱۱/۲۹', status: 'آماده', owner: 'سارا محمدی' },
-  { id: 'R-1046', title: 'گزارش درخواست‌ها', category: 'درخواست‌ها', date: '۱۴۰۳/۱۱/۲۸', status: 'در حال ساخت', owner: 'آرش رضایی' },
+  { id: 'R-1046', title: 'گزارش درخواست‌ها', category: 'درخواست‌ها', date: '۱۴۰۳/۱۱/۲۸', status: 'در حال ساخت', owner: 'آرش ' },
   { id: 'R-1045', title: 'گزارش تکمیل وظایف', category: 'وظایف', date: '۱۴۰۳/۱۱/۲۶', status: 'آماده', owner: 'نیما احمدی' },
 ]
 
@@ -24,7 +24,7 @@ export default function ReportsPage({ toast }) {
 
   const createReport = () => {
     const id = `R-${1049 + reports.length - initialReports.length}`
-    setReports((current) => [{ id, title: 'گزارش جدید', category: 'سفارشی', date: 'امروز', status: 'در حال ساخت', owner: 'آرش رضایی' }, ...current])
+    setReports((current) => [{ id, title: 'گزارش جدید', category: 'سفارشی', date: 'امروز', status: 'در حال ساخت', owner: 'آرش ' }, ...current])
     toast.success('گزارش جدید ساخته شد.')
   }
 

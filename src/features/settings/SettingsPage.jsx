@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import Icon from '../../components/Icon'
 import PageHeader from '../../components/PageHeader'
 
-const initial = { name: 'آرش رضایی', email: 'arash@example.com', language: 'فارسی', timezone: 'تهران (UTC+03:30)' }
+const initial = { name: 'آرش ', email: 'arash@example.com', language: 'فارسی', timezone: 'تهران (UTC+03:30)' }
 
 export default function SettingsPage({ toast }) {
   const [profile, setProfile] = useState(initial)
